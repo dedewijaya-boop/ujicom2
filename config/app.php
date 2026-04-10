@@ -14,7 +14,7 @@ return [
     */
     
 
-    'name' => env('APP_NAME', 'Lasvara Decor ID'),
+    'name' => env('APP_NAME', 'Lavara Decor ID'),
     
 
     /*

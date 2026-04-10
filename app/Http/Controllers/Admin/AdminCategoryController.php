@@ -48,7 +48,7 @@ class AdminCategoryController extends Controller
         ]);
     
         return redirect()->route('admin.categories.index')
-                         ->with('success', 'Category created successfully.');
+                         ->with('success', 'Kategori berhasil dibuat.');
     }
     
     public function update(Request $request, Category $category)
@@ -70,7 +70,7 @@ class AdminCategoryController extends Controller
         $category->update($validated);
     
         return redirect()->route('admin.categories.index')
-                         ->with('success', 'Category updated successfully.');
+                         ->with('success', 'Kategori berhasil diperbarui.');
     }
     /**
      * Display the specified category.
@@ -97,12 +97,12 @@ class AdminCategoryController extends Controller
     {
         if ($category->products()->count() > 0) {
             return redirect()->back()
-                             ->with('error', 'Cannot delete category with associated products.');
+                             ->with('error', 'Tidak dapat menghapus kategori yang memiliki produk terkait.');
         }
 
         $category->delete();
 
         return redirect()->route('admin.categories.index')
-                         ->with('success', 'Category deleted successfully.');
+                         ->with('success', 'Kategori berhasil dihapus.');
     }
 }

@@ -57,7 +57,7 @@ public function create()
         Product::create($validated);
 
         return redirect()->route('admin.products.index')
-                         ->with('success', 'Product created successfully.');
+                         ->with('success', 'Produk berhasil dibuat.');
     }
 
     /**
@@ -107,7 +107,7 @@ public function create()
         $product->update($validated);
 
         return redirect()->route('admin.products.index')
-                         ->with('success', 'Product updated successfully.');
+                         ->with('success', 'Produk berhasil diperbarui.');
     }
 
     /**
@@ -127,6 +127,6 @@ public function create()
         $product->delete();
 
         return redirect()->route('admin.products.index')
-                         ->with('success', 'Product deleted successfully.');
+                         ->with('success', 'Produk berhasil dihapus.');
     }
 }

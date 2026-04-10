@@ -167,13 +167,13 @@
         <div class="header">
             <h1>{{ config('app.name') }}</h1>
             <div class="invoice-meta">
-                <span class="invoice-number">Invoice #{{ $order->id }}</span>
-                <span class="invoice-date">Date: {{ $order->created_at->format('F j, Y') }}</span>
+                <span class="invoice-number">Faktur #{{ $order->id }}</span>
+                <span class="invoice-date">Tanggal: {{ $order->created_at->format('F j, Y') }}</span>
             </div>
         </div>
 
         <div class="customer-info">
-            <h2>Bill To:</h2>
+            <h2>Tagihan Kepada:</h2>
             <p><strong>{{ $order->user->name }}</strong></p>
             <p>{{ $order->shipping_address }}</p>
             <p>{{ $order->shipping_city }}, {{ $order->shipping_zip }}</p>
@@ -201,9 +201,9 @@
         <table class="table">
             <thead>
                 <tr>
-                    <th>Product</th>
-                    <th class="text-right">Price</th>
-                    <th class="text-right">Quantity</th>
+                    <th>Produk</th>
+                    <th class="text-right">Harga</th>
+                    <th class="text-right">Jumlah</th>
                     <th class="text-right">Total</th>
                 </tr>
             </thead>
@@ -222,18 +222,18 @@
         <div class="totals">
             @if($order->discount > 0)
             <div class="total-row">
-                <span>Discount:</span>
+                <span>Diskon:</span>
                 <span>-{{ number_format($order->discount, 2) }} €</span>
             </div>
             @endif
             <div class="total-row grand-total">
-                <span>Grand Total:</span>
+                <span>Total Keseluruhan:</span>
                 <span>{{ number_format($order->total, 2) }} €</span>
             </div>
 
 <div class="footer">
-            <p>Thank you for your business!</p>
-            <p>If you have any questions about this invoice, please contact our support team.</p>
+            <p>Terima kasih atas bisnis Anda!</p>
+            <p>Jika Anda memiliki pertanyaan tentang faktur ini, silakan hubungi tim dukungan kami.</p>
         </div>
 
 

@@ -5,7 +5,7 @@
     <!-- Hero Section - Enhanced with parallax effect -->
     <div class="relative bg-gray-900 overflow-hidden h-screen max-h-[80vh]">
         <div class="absolute inset-0 overflow-hidden">
-                    <img src="https://images.pexels.com/photos/12495610/pexels-photo-12495610.jpeg" 
+                    <img src="{{ asset('images/poster vintage.jpeg') }}" 
                  alt="Dekorasi papan MDF Lasvara Decor"  
                          class="w-full h-full object-cover object-center">
                     <div class="absolute inset-0 bg-black bg-opacity-50"></div>
@@ -27,9 +27,9 @@
 
     <!-- Main Content -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+        <div class="grid justify-items-center">
             <!-- Text Content - Enhanced typography -->
-            <div class="prose prose-emerald prose-lg text-gray-600 lg:max-w-none">
+            <div class="prose prose-emerald prose-lg text-center text-gray-600 lg:max-w-2xl mx-auto">
                 <h2 class="text-4xl font-bold text-gray-900 mb-8 font-serif tracking-tight">Lasvara Decor ID</h2>
                 
                 <p class="text-lg leading-relaxed">
@@ -38,13 +38,13 @@
                     Kami menggabungkan kreativitas desain dengan pengerjaan yang teliti untuk menghasilkan dekorasi yang unik dan menarik.
                 </p>
                 
-                <h3 class="text-2xl font-bold text-gray-900 mt-12 mb-6 border-l-4 border-emerald-500 pl-4">Filosofi Kami</h3>
+                <h3 class="text-2xl font-bold text-gray-900 mt-12 mb-6 border-l-4 border-emerald-500 pl-4 mx-auto inline-block">Filosofi Kami</h3>
                 <p class="leading-relaxed">
                     Setiap dekorasi Lasvara dibuat dengan penuh ketelitian dan kreativitas oleh para pengrajin kami. 
                     Kami menggunakan bahan MDF berkualitas untuk menciptakan dekorasi yang tidak hanya indah, tetapi juga tahan lama dan bernilai estetika tinggi.
                 </p>
                 
-                <div class="mt-10 bg-emerald-50 p-6 rounded-lg border border-emerald-100">
+                <div class="mt-10 bg-emerald-50 p-6 rounded-lg border border-emerald-100 mx-auto inline-block text-left max-w-2xl">
                     <blockquote class="italic text-gray-700">
                         "Setiap dekorasi memiliki cerita, dan kami ingin membantu Anda menampilkan cerita tersebut di setiap ruangan."
                         <footer class="mt-2 text-emerald-600 font-medium">— Dede Wijaya, Pengrajin Utama</footer>

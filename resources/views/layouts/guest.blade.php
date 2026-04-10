@@ -15,14 +15,16 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
     <body class="font-sans text-gray-900 antialiased">
-        <div class="min-h-screen flex flex-col sm:justify-center items-center pt-6 sm:pt-0 bg-gray-100 dark:bg-gray-900">
-            <div>
-                <a href="/">
-                    <x-application-logo class="w-20 h-20 fill-current text-gray-500" />
+        <div class="min-h-screen flex flex-col sm:justify-center items-center pt-6 sm:pt-0 bg-gradient-to-br from-emerald-50 to-teal-100">
+            <!-- Logo Section -->
+            <div class="mb-6 text-center">
+                <a href="/" class="flex flex-col items-center gap-2">
+                    <img src="{{ asset('images/lasvara-decor-indonesia.png') }}" class="h-16 w-auto" alt="Logo Lasvara Decor ID">
+                    <span class="text-2xl font-bold text-emerald-800">Lasvara Decor ID</span>
                 </a>
             </div>
 
-            <div class="w-full sm:max-w-md mt-6 px-6 py-4 bg-white dark:bg-gray-800 shadow-md overflow-hidden sm:rounded-lg">
+            <div class="w-full sm:max-w-md px-6 py-8 bg-white shadow-lg overflow-hidden sm:rounded-xl border border-emerald-100">
                 {{ $slot }}
             </div>
         </div>

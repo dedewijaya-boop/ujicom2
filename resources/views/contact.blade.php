@@ -20,12 +20,12 @@
                     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
                         <div class="bg-emerald-50 p-6 rounded-2xl">
                             <h3 class="text-lg font-semibold text-emerald-800 mb-4">Lokasi Toko</h3>
-                            <p class="text-gray-700">Alamat toko Anda<br>Indonesia</p>
+                            <p class="text-gray-700">Alamat toko Anda<br>Kp.Baru desa citayam Kec. Tajurhalang Kab.Bogor</p>
                         </div>
                         <div class="bg-emerald-50 p-6 rounded-2xl">
                             <h3 class="text-lg font-semibold text-emerald-800 mb-4">Kontak Langsung</h3>
-                            <p class="text-gray-700">Telepon: +62 000 0000 0000</p>
-                            <p class="text-gray-700">Email: admin@lasvaradecor.id</p>
+                            <p class="text-gray-700">Telepon: +6285810435476</p>
+                            <p class="text-gray-700">Email: lasvaradecorindonesia@gmail.com</p>
                         </div>
                         <div class="bg-emerald-50 p-6 rounded-2xl">
                             <h3 class="text-lg font-semibold text-emerald-800 mb-4">Jam Operasional</h3>

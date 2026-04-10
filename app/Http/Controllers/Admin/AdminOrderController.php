@@ -32,6 +32,6 @@ class AdminOrderController extends Controller
         ]);
 
         $order->update($validated);
-        return redirect()->route('admin.orders.index')->with('success', 'Order updated successfully');
+        return redirect()->route('admin.orders.index')->with('success', 'Pesanan berhasil diperbarui');
     }
 }

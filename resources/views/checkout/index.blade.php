@@ -6,7 +6,7 @@
         <div class="md:flex md:space-x-8">
             <!-- Checkout Form -->
             <div class="md:w-2/3">
-                <h2 class="text-2xl font-bold text-gray-900 mb-6">Informations de livraison</h2>
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">Informasi Pengiriman</h2>
                 
                 <form action="{{ route('checkout.store') }}" method="POST" class="bg-white shadow rounded-lg p-6">
                     @csrf
@@ -14,18 +14,18 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <!-- Personal Information -->
                         <div class="md:col-span-2">
-                            <h3 class="text-lg font-medium text-gray-900 mb-4">Informations personnelles</h3>
+                            <h3 class="text-lg font-medium text-gray-900 mb-4">Informasi Pribadi</h3>
                         </div>
                         
                         <div>
-                            <label for="first_name" class="block text-sm font-medium text-gray-700">Prénom</label>
+                            <label for="first_name" class="block text-sm font-medium text-gray-700">Nama Depan</label>
                             <input type="text" id="first_name" name="first_name" 
                                    value="{{ old('first_name', $user->name ?? '') }}"
                                    class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
                         </div>
                         
                         <div>
-                            <label for="last_name" class="block text-sm font-medium text-gray-700">Nom</label>
+                            <label for="last_name" class="block text-sm font-medium text-gray-700">Nama Belakang</label>
                             <input type="text" id="last_name" name="last_name" 
                                    value="{{ old('last_name', $user->last_name ?? '') }}"
                                    class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
@@ -39,7 +39,7 @@
                         </div>
                         
                         <div>
-                            <label for="phone" class="block text-sm font-medium text-gray-700">Téléphone</label>
+                            <label for="phone" class="block text-sm font-medium text-gray-700">Telepon</label>
                             <input type="text" id="phone" name="phone" 
                                    value="{{ old('phone', $user->phone ?? '') }}"
                                    class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
@@ -47,66 +47,47 @@
                         
                         <!-- Shipping Address -->
                         <div class="md:col-span-2 mt-6">
-                            <h3 class="text-lg font-medium text-gray-900 mb-4">Adresse de livraison</h3>
+                            <h3 class="text-lg font-medium text-gray-900 mb-4">Alamat Pengiriman</h3>
                         </div>
                         
                         <div class="md:col-span-2">
-                            <label for="address" class="block text-sm font-medium text-gray-700">Adresse</label>
+                            <label for="address" class="block text-sm font-medium text-gray-700">Alamat</label>
                             <input type="text" id="address" name="address" 
                                    value="{{ old('address', $user->address ?? '') }}"
                                    class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
                         </div>
                         
                         <div>
-                            <label for="city" class="block text-sm font-medium text-gray-700">Ville</label>
+                            <label for="city" class="block text-sm font-medium text-gray-700">Kota</label>
                             <input type="text" id="city" name="city" 
                                    value="{{ old('city', $user->city ?? '') }}"
                                    class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
                         </div>
                         
                         <div>
-                            <label for="country" class="block text-sm font-medium text-gray-700">Pays</label>
-                            <select id="country" name="country" class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
-                                <option value="France">France</option>
-                                <option value="Belgique">Belgique</option>
-                                <option value="Suisse">Suisse</option>
-                                <option value="Luxembourg">Luxembourg</option>
-                            </select>
-                        </div>
-                        
-                        <div>
-                            <label for="zip_code" class="block text-sm font-medium text-gray-700">Code postal</label>
+                            <label for="zip_code" class="block text-sm font-medium text-gray-700">Kode Pos</label>
                             <input type="text" id="zip_code" name="zip_code" 
                                    value="{{ old('zip_code', $user->zip_code ?? '') }}"
                                    class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
                         </div>
                         
+                        <div>
+                            <label for="country" class="block text-sm font-medium text-gray-700">Negara</label>
+                            <input type="text" id="country" name="country" 
+                                   value="{{ old('country', 'Indonesia') }}"
+                                   class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm py-2 px-3 focus:outline-none focus:ring-emerald-500 focus:border-emerald-500">
+                        </div>
+                        
                         <!-- Payment Method -->
                         <div class="md:col-span-2 mt-6">
-                            <h3 class="text-lg font-medium text-gray-900 mb-4">Méthode de paiement</h3>
+                            <h3 class="text-lg font-medium text-gray-900 mb-4">Metode Pembayaran</h3>
                             
                             <div class="space-y-4">
-                                <div class="flex items-center">
-                                    <input id="card" name="payment_method" type="radio" value="card" checked 
+                                        <div class="flex items-center">
+                                    <input id="cod" name="payment_method" type="radio" value="cod" checked 
                                            class="h-4 w-4 text-emerald-600 focus:ring-emerald-500 border-gray-300">
-                                    <label for="card" class="ml-3 block text-sm font-medium text-gray-700">
-                                        Carte de crédit
-                                    </label>
-                                </div>
-                                
-                                <div class="flex items-center">
-                                    <input id="paypal" name="payment_method" type="radio" value="paypal" 
-                                           class="h-4 w-4 text-emerald-600 focus:ring-emerald-500 border-gray-300">
-                                    <label for="paypal" class="ml-3 block text-sm font-medium text-gray-700">
-                                        PayPal
-                                    </label>
-                                </div>
-                                
-                                <div class="flex items-center">
-                                    <input id="bank_transfer" name="payment_method" type="radio" value="bank_transfer" 
-                                           class="h-4 w-4 text-emerald-600 focus:ring-emerald-500 border-gray-300">
-                                    <label for="bank_transfer" class="ml-3 block text-sm font-medium text-gray-700">
-                                        Virement bancaire
+                                    <label for="cod" class="ml-3 block text-sm font-medium text-gray-700">
+                                        COD
                                     </label>
                                 </div>
                             </div>
@@ -115,7 +96,7 @@
                     
                     <div class="mt-8 flex justify-end">
                         <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-md font-medium">
-                            Passer la commande
+                            Lakukan Pemesanan
                         </button>
                     </div>
                 </form>
@@ -124,7 +105,7 @@
             <!-- Order Summary -->
             <div class="md:w-1/3 mt-8 md:mt-0">
                 <div class="bg-white shadow rounded-lg p-6">
-                    <h2 class="text-lg font-medium text-gray-900 mb-6">Récapitulatif de commande</h2>
+                    <h2 class="text-lg font-medium text-gray-900 mb-6">Ringkasan Pesanan</h2>
                     
                     <div class="divide-y divide-gray-200">
                         <!-- resources/views/checkout/index.blade.php -->
@@ -156,7 +137,7 @@
                     
                     <div class="flex justify-between mt-1">
                         <p class="text-sm text-gray-500">
-                            Quantité: {{ $item['quantity'] }}
+                            Jumlah: {{ $item['quantity'] }}
                         </p>
                         <p class="text-sm font-medium text-gray-900">
                             {{ rupiah($item['price'] * $item['quantity']) }}
@@ -178,4 +159,5 @@
         </div>
     </div>
 </div>
+
 @endsection

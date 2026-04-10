@@ -28,7 +28,7 @@
         <div class="w-64 bg-gradient-to-b from-gray-900 to-gray-800 text-white fixed h-screen overflow-y-auto shadow-xl">
             <!-- Logo -->
             <div class="p-6 border-b border-gray-700">
-                <h1 class="text-2xl font-bold text-emerald-400">◆ Emeraude</h1>
+                <h1 class="text-2xl font-bold text-emerald-400">Lasvara Decor</h1>
                 <p class="text-xs text-gray-400 mt-1">Admin Dashboard</p>
             </div>
 

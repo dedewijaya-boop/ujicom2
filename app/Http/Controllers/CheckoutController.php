@@ -64,7 +64,7 @@ public function index()
             'city' => 'required|string|max:255',
             'country' => 'required|string|max:255',
             'zip_code' => 'required|string|max:20',
-            'payment_method' => 'required|string|in:card,paypal,bank_transfer',
+            'payment_method' => 'required|string|in:cod',
         ]);
 
         // Get cart items
